@@ -35,3 +35,4 @@ schema,schema,auto
 playwright,playwright,auto
 agent-browser,agent-browser,auto
 browser-use,browser-use,auto
+specs,specs,auto
