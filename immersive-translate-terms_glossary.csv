@@ -1,17 +1,11 @@
 source,target,tgt_lng
-task,task,auto
-tasks,tasks,auto
 coding agent,coding agent,auto
-coding agents,coding agents,auto
-your mind,your mind,auto
 system prompt,system prompt,auto
 skill,skill,auto
-skills,skills,auto
 claude skills,claude skills,auto
 agent skills,agent skills,auto
 code review,code review,auto
 tool,tool,auto
-tools,tools,auto
 tool calling,tool calling,auto
 function calling,function calling,auto
 tool use,tool use,auto
@@ -19,20 +13,17 @@ prompt engineering,prompt engineering,auto
 context engineering,context engineering,auto
 prompting,prompting,auto
 prompt,prompt,auto
-tokens,tokens,auto
 token,token,auto
 claude code,claude code,auto
-agents,agents,auto
 agent,agent,auto
 subagent,subagent,auto
-subagents,subagents,auto
 claude cookbooks,claude cookbooks,auto
 claude's skills,claude's skills,auto
-secrets,secrets,auto
-secret,secret,auto
-schemas,schemas,auto
 schema,schema,auto
 playwright,playwright,auto
 agent-browser,agent-browser,auto
 browser-use,browser-use,auto
 specs,specs,auto
+FirstMate,FirstMate,auto
+CrewMates,CrewMates,auto
+herdr,herdr,auto
